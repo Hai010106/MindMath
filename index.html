@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMath - Thách thức toán học</title>
+    <!-- Phông chữ thân thiện cho trẻ em -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Màn hình Start -->
+        <section id="start-screen" class="screen active">
+            <div class="logo-container">
+                <img src="assets/images/king.png" alt="MindMath Logo" id="main-logo">
+            </div>
+            <h1>MindMath</h1>
+            <p>Rèn luyện trí não, chinh phục toán học!</p>
+            <button id="btn-start" class="btn-img">
+                <img src="assets/images/play.png" alt="Bắt đầu">
+            </button>
+        </section>
+
+        <!-- Màn hình Game -->
+        <section id="game-screen" class="screen">
+            <div class="game-header">
+                <div class="timer-box">
+                    <img src="assets/images/stopwatch.png" alt="Timer" class="icon-small">
+                    <span id="timer">60</span>s
+                </div>
+                <div class="score-box">
+                    Điểm: <span id="score">0</span>
+                </div>
+            </div>
+
+            <div class="math-container">
+                <div id="equation">5 + 7 = ?</div>
+            </div>
+
+            <div id="options" class="options-grid">
+                <!-- Đáp án sẽ được render từ JS -->
+            </div>
+
+            <!-- Hiệu ứng feedback -->
+            <div id="feedback-overlay" class="hidden">
+                <img src="assets/images/check.png" alt="Đúng rồi" id="feedback-img">
+            </div>
+        </section>
+
+        <!-- Màn hình Game Over -->
+        <section id="game-over-screen" class="screen">
+            <div class="trophy-container">
+                <img src="assets/images/trophy.png" alt="Trophy" id="trophy-img">
+            </div>
+            <h2>Kết thúc!</h2>
+            <p>Số điểm của bạn: <span id="final-score">0</span></p>
+            <button id="btn-restart" class="btn-img">
+                <img src="assets/images/synchronize.png" alt="Chơi lại">
+            </button>
+        </section>
+    </div>
+
+    <!-- Load Logic trước, Main sau -->
+    <script src="js/logic.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
